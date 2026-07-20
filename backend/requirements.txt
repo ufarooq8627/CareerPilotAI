@@ -9,3 +9,7 @@ streamlit
 httpx
 pytest
 python-dotenv
+aiofiles
+pypdf
+python-docx
+python-multipart
